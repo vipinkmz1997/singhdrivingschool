@@ -1,16 +1,14 @@
 heading: Our learners & school
 photos:
-- image: /assets/uploads/certificate-1.jpg
-  caption: Course completed!
-- image: /assets/uploads/students-group-1.jpg
-  caption: Our learners
-- image: /assets/uploads/theory-tyre-change.jpg
-  caption: Saturday practical class
-- image: /assets/uploads/certificate-2.jpg
-  caption: Another happy learner
-- image: /assets/uploads/office.jpg
-  caption: Our office
-- image: /assets/uploads/school-car-night.jpg
-  caption: Training car
-- image: /assets/uploads/photo_2026-12-15_23-12-24.jpg
-  caption: detail
+  - image: /assets/uploads/certificate-1.jpg
+    caption: Course completed!
+  - image: /assets/uploads/students-group-1.jpg
+    caption: Our learners
+  - image: /assets/uploads/theory-tyre-change.jpg
+    caption: Saturday practical class
+  - image: /assets/uploads/certificate-2.jpg
+    caption: Another happy learner
+  - image: /assets/uploads/office.jpg
+    caption: Our office
+  - image: /assets/uploads/school-car-night.jpg
+    caption: Training car
