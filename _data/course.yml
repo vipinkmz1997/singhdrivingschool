@@ -1,0 +1,26 @@
+heading: One complete course. One simple price.
+name: Car Driving Course
+fee: '4500'
+details:
+- label: Duration
+  value: 3 weeks
+- label: Daily driving
+  value: 8 km per day
+- label: Driving classes
+  value: Monday to Friday
+- label: Total driving
+  value: 120 km
+- label: Saturday
+  value: Theory class
+- label: Sunday
+  value: false
+- label: Timing
+  value: 6:00 AM – 7:00 PM (choose your slot)
+week:
+- day: Mon – Fri
+  text: On-road driving lessons, 8 km a day, with an instructor beside you.
+- day: Saturday
+  text: 'Theory class: checking engine oil, how the car''s controls and functions work, and changing a tyre.'
+- day: Sunday
+  text: Rest day.
+timing_text: Pick the daily slot that fits around your college or work.

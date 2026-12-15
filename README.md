@@ -2,9 +2,9 @@
 
 This is a static Jekyll site, so GitHub Pages builds it automatically with no build tools needed.
 
-- `_data/site.yml` holds **all** the text, numbers and photo paths. `index.html` is only the template.
+- `_data/*.yml` holds all the text, numbers and photo paths, with one file per page section. `index.html` is only the template.
 - `assets/uploads/` holds the photos. Pages CMS uploads new photos here.
-- `.pages.yml` is the Pages CMS config. It turns `site.yml` into a simple form-based editor.
+- `.pages.yml` is the Pages CMS config. It turns those files into a simple form-based editor.
 - `CLIENT-GUIDE.md` is the how-to for the client.
 
 ## Deploy on GitHub Pages (free)

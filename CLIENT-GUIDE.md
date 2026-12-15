@@ -7,16 +7,23 @@ You can change any text, price, phone number or photo on the website yourself. Y
 2. Sign in using the **same email address** the invitation was sent to. You don't need a GitHub account.
 
 ## Changing something
-1. Go to **https://app.pagescms.org** on your phone or computer and sign in.
-2. Open the **singhdrivingschool** project, then click **Website content**.
-3. The page is split into sections that match the website: *Top banner*, *About us*, *Course & fees*, *Our cars*, *Photo gallery*, *Branches*, *FAQ* and so on.
-4. Change what you need, for example:
-   - **Fee:** *Course & fees → Fee*. Type numbers only, e.g. `5000`.
-   - **Phone number:** *Branches → (branch) → Phone number*.
-   - **Add a photo:** *Photo gallery → Photos → Add an entry*. Upload the photo and type a short caption.
-   - **Add a question:** *FAQ → Add an entry*.
-   - **Show a notice** (e.g. "Closed on 26 January"): type it in *Announcement bar*. Empty the box to hide it again.
-5. Click **Save**. Wait 1–2 minutes, then refresh the website.
+1. Go to **https://app.pagescms.org** and sign in, then open **singhdrivingschool**.
+2. The menu on the left lists the website's sections, numbered in the same order you see them on the website:
+   1. **Top banner**: the big heading, the main photo and the red price tag
+   2. **About us**: the about text and the numbers in the black strip
+   3. **Course & fees**: the fee, course details and weekly schedule
+   4. **What you'll learn**
+   5. **Our cars**
+   6. **Photo gallery**: add, remove or reorder photos
+   7. **Branches & maps**: addresses, instructors and phone numbers
+   8. **FAQ**
+   9. **Phone, WhatsApp, timings & notice bar**
+   10. **Google search text** (you'll rarely need this)
+3. Open a section and change what you need. Lists start folded up, so click an item to open it.
+   - **Change the fee:** update it in **3. Course & fees → Fee**, and also in **1. Top banner → Red price tag – price**.
+   - **Add a gallery photo:** go to **6. Photo gallery → Add an entry**, upload the photo and optionally add a caption. Visitors scroll through the photos with arrows, so you can add as many as you like.
+   - **Show a notice** (e.g. "Closed on 26 January"): type it in **9 → Notice bar**. Empty the box to hide it again.
+4. Click **Save**. Wait 1–2 minutes, then refresh the website.
 
 ## Tips
 - Photos look best when they are landscape (wider than they are tall) and under 1 MB.

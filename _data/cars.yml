@@ -1,0 +1,9 @@
+heading: Learn on modern, well-kept cars
+note: Same course and same fee on both cars. Tell us your preference when you book.
+items:
+- name: Maruti Baleno
+  text: Hatchback · easy to handle for beginners
+  image: /assets/uploads/baleno.jpg
+- name: Maruti Brezza
+  text: Compact SUV · great for confident road skills
+  image: /assets/uploads/brezza.jpg
