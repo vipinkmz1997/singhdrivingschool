@@ -9,7 +9,7 @@ You can change any text, price, phone number or photo on the website yourself. Y
 ## Changing something
 1. Go to **https://app.pagescms.org** and sign in, then open **singhdrivingschool**.
 2. The menu on the left lists the website's sections, numbered in the same order you see them on the website:
-   1. **Top banner**: the big heading, the main photo and the red price tag
+   1. **Top banner & price**: the big heading, the main photo and the red price tag
    2. **About us**: the about text and the numbers in the black strip
    3. **Course & fees**: the fee, course details and weekly schedule
    4. **What you'll learn**
@@ -17,12 +17,12 @@ You can change any text, price, phone number or photo on the website yourself. Y
    6. **Photo gallery**: add, remove or reorder photos
    7. **Branches & maps**: addresses, instructors and phone numbers
    8. **FAQ**
-   9. **Phone, WhatsApp, timings & notice bar**
-   10. **Google search text** (you'll rarely need this)
+   9. **Contact & notice bar**: phone numbers, WhatsApp, opening hours and the notice bar
+   10. **Google search**: the text shown in Google results (you'll rarely need this)
 3. Open a section and change what you need. Lists start folded up, so click an item to open it.
-   - **Change the fee:** update it in **3. Course & fees → Fee**, and also in **1. Top banner → Red price tag – price**.
+   - **Change the fee:** update it in **3. Course & fees → Fee**, and also in **1. Top banner & price → Red price tag – price**.
    - **Add a gallery photo:** go to **6. Photo gallery → Add an entry**, upload the photo and optionally add a caption. Visitors scroll through the photos with arrows, so you can add as many as you like.
-   - **Show a notice** (e.g. "Closed on 26 January"): type it in **9 → Notice bar**. Empty the box to hide it again.
+   - **Show a notice** (e.g. "Closed on 26 January"): type it in **9. Contact & notice bar → Notice bar**. Empty the box to hide it again.
 4. Click **Save**. Wait 1–2 minutes, then refresh the website.
 
 ## Tips

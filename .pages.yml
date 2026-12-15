@@ -5,7 +5,7 @@ media:
 
 content:
   - name: banner
-    label: 1. Top banner (heading, photo, price tag)
+    label: 1. Top banner & price
     icon: Home01
     type: file
     path: _data/banner.yml
@@ -22,7 +22,7 @@ content:
       - { name: reviews, label: Number of Google reviews, type: string, description: "e.g. 2,500+" }
 
   - name: about
-    label: 2. About us + numbers strip
+    label: 2. About us
     icon: UserGroup
     type: file
     path: _data/about.yml
@@ -134,7 +134,7 @@ content:
           - { name: map_search, label: "Map: what to search on Google Maps", type: string, description: "Usually the school name + address. Only change if the map shows the wrong place." }
 
   - name: faq
-    label: 8. FAQ (questions & answers)
+    label: 8. FAQ
     icon: HelpCircle
     type: file
     path: _data/faq.yml
@@ -149,7 +149,7 @@ content:
           - { name: answer, label: Answer, type: text }
 
   - name: contact
-    label: 9. Phone, WhatsApp, timings & notice bar
+    label: 9. Contact & notice bar
     icon: Call
     type: file
     path: _data/contact.yml
@@ -165,7 +165,7 @@ content:
       - { name: tagline, label: Tagline (footer), type: string }
 
   - name: seo
-    label: 10. Google search text (rarely needed)
+    label: 10. Google search
     icon: Search01
     type: file
     path: _data/seo.yml
