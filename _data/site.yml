@@ -1,0 +1,153 @@
+# All website text lives in this file.
+# The client edits it through Pages CMS (app.pagescms.org), so they never need to touch code.
+
+school_name: Singh Driving School
+tagline: Learn Safe, Drive Safe
+seo_title: Singh Driving School | Govt. Approved Car Driving Classes in Mohali & Chandigarh
+seo_description: Govt. approved car driving school in Mohali (Phase 7) and Chandigarh (Sector 40C). 3-week course, 120 km driving, ₹4500. Call 98721 86831.
+main_phone: "98721 86831"
+main_whatsapp: "919872186831"
+instagram: singh_drivingschool
+timings: Mon–Sat, 6:00 AM – 7:00 PM
+announcement: ""
+
+hero:
+  badge: Govt. Approved · Mohali & Chandigarh
+  heading_line1: Learn Safe,
+  heading_line2: Drive Safe.
+  text: Three weeks, 120 km of real road practice, and patient instructors who stay with you from your first gear change to your driving test.
+  image: /assets/uploads/school-car.jpg
+  rating: "4.9"
+  reviews: 2,500+
+
+about:
+  heading: Driving lessons that build real confidence
+  paragraph1: Singh Driving School is a government-registered motor training school with branches in Phase 7, Mohali and Sector 40C, Chandigarh. Learners from across the Tricity have trusted us to teach them the right way to drive, calmly, carefully and fully in control.
+  paragraph2: Every learner gets a fixed daily slot, practice on real city roads and a Saturday theory class covering how a car actually works. By the end of the course you'll be confident in everyday traffic.
+  image: /assets/uploads/students-group-2.jpg
+  highlights:
+    - Experienced & trained instructors
+    - Safe driving is our first priority
+    - Practical + theory knowledge
+    - 100% satisfaction guaranteed
+
+stats:
+  - number: 2,500+
+    label: Google reviews
+  - number: 4.9★
+    label: Average rating
+  - number: "2"
+    label: Branches in the Tricity
+  - number: "120"
+    label: km of driving per course
+
+course:
+  heading: One complete course. One simple price.
+  name: Car Driving Course
+  fee: "4500"
+  details:
+    - label: Duration
+      value: 3 weeks
+    - label: Daily driving
+      value: 8 km per day
+    - label: Driving classes
+      value: Monday to Friday
+    - label: Total driving
+      value: 120 km
+    - label: Saturday
+      value: Theory class
+    - label: Sunday
+      value: "Off"
+    - label: Timing
+      value: 6:00 AM – 7:00 PM (choose your slot)
+  week:
+    - day: Mon – Fri
+      text: On-road driving lessons, 8 km a day, with an instructor beside you.
+    - day: Saturday
+      text: "Theory class: checking engine oil, how the car's controls and functions work, and changing a tyre."
+    - day: Sunday
+      text: Rest day.
+  timing_text: Pick the daily slot that fits around your college or work.
+
+learn:
+  heading: From the basics to confident driving
+  items:
+    - icon: 🚗
+      title: Car controls
+      text: Clutch, gears, brakes, mirrors and steering explained before you move an inch.
+    - icon: 🛣️
+      title: Real road traffic
+      text: Practice on real Tricity roads, roundabouts and busy markets, not just empty grounds.
+    - icon: 🅿️
+      title: Parking
+      text: Parallel, reverse and slope parking practice until it feels easy.
+    - icon: 🔧
+      title: Car care
+      text: Check engine oil, understand warning lights and change a tyre yourself.
+    - icon: 🚦
+      title: Traffic rules
+      text: Road signs, lane discipline and the rules every driver needs to know.
+    - icon: 🙂
+      title: Confidence
+      text: Patient, step-by-step teaching so nervous beginners feel at ease behind the wheel.
+
+cars:
+  heading: Learn on modern, well-kept cars
+  note: Same course and same fee on both cars. Tell us your preference when you book.
+  items:
+    - name: Maruti Baleno
+      text: Hatchback · easy to handle for beginners
+      image: /assets/uploads/baleno.jpg
+    - name: Maruti Brezza
+      text: Compact SUV · great for confident road skills
+      image: /assets/uploads/brezza.jpg
+
+gallery:
+  heading: Our learners & school
+  photos:
+    - image: /assets/uploads/certificate-1.jpg
+      caption: Course completed!
+    - image: /assets/uploads/students-group-1.jpg
+      caption: Our learners
+    - image: /assets/uploads/theory-tyre-change.jpg
+      caption: Saturday practical class
+    - image: /assets/uploads/certificate-2.jpg
+      caption: Another happy learner
+    - image: /assets/uploads/office.jpg
+      caption: Our office
+    - image: /assets/uploads/school-car-night.jpg
+      caption: Training car
+
+branches:
+  - name: Mohali – Phase 7, Sector 61
+    address: Near Chawla Chowk, Phase 7, Sector 61, Sahibzada Ajit Singh Nagar, Punjab 160062
+    instructor: Manpreet Singh Aujla
+    phone: "98721 86831"
+    rating: ★ 4.9 · 1,700+ Google reviews
+    map_search: Singh Driving School (Govt. Registered), near Chawla Chowk, Phase 7, Sector 61, Mohali
+    directions_link: https://share.google/Lubdp3vaFS88BvJ6W
+  - name: Chandigarh – Sector 40C
+    address: Main Market, Sector 40C Road, Chandigarh
+    instructor: Satnam Singh Aujla
+    phone: "98787 81231"
+    rating: ★ 4.9 · 800+ Google reviews
+    map_search: Singh Driving School (Govt.Registered), Sector 40C, Chandigarh
+    directions_link: https://share.google/Nati4PflZveJOB0Mu
+
+faq:
+  - question: How long is the course?
+    answer: Three weeks. You drive Monday to Friday (8 km a day, 120 km in total), attend a theory class on Saturday and rest on Sunday.
+  - question: What is the fee?
+    answer: The complete course costs ₹4500.
+  - question: What are the class timings?
+    answer: Classes run from 6:00 AM to 7:00 PM. You pick a daily slot that suits you when you book.
+  - question: I have never driven before. Can I join?
+    answer: Yes. Most of our learners start from zero. Our instructors begin with the basics and go at your pace.
+  - question: Which car will I learn on?
+    answer: We train on the Maruti Baleno and the Maruti Brezza. Let us know your preference when you book.
+  - question: Is the school government approved?
+    answer: Yes, Singh Driving School is a government-registered motor training school.
+
+contact:
+  heading: Ready to start driving?
+  text: Send us your details and we'll call you back with available slots, or just call or WhatsApp us directly.

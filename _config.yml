@@ -1,0 +1,6 @@
+title: Singh Driving School
+# GitHub Pages sets baseurl automatically for project sites.
+exclude:
+  - README.md
+  - CLIENT-GUIDE.md
+  - .pages.yml

@@ -1,0 +1,142 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: website
+    label: Website content
+    type: file
+    path: _data/site.yml
+    fields:
+      - { name: school_name, label: School name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: announcement, label: "Announcement bar (leave empty to hide)", type: string }
+      - { name: main_phone, label: Main phone number, type: string }
+      - { name: main_whatsapp, label: "Main WhatsApp number (with 91, no spaces, e.g. 919872186831)", type: string }
+      - { name: instagram, label: Instagram username, type: string }
+      - { name: timings, label: Opening hours, type: string }
+      - { name: seo_title, label: Google search title, type: string }
+      - { name: seo_description, label: Google search description, type: text }
+
+      - name: hero
+        label: Top banner
+        type: object
+        fields:
+          - { name: badge, label: Small badge text, type: string }
+          - { name: heading_line1, label: Heading line 1, type: string }
+          - { name: heading_line2, label: Heading line 2 (red), type: string }
+          - { name: text, label: Intro text, type: text }
+          - { name: image, label: Banner photo, type: image }
+          - { name: rating, label: Google rating, type: string }
+          - { name: reviews, label: Number of reviews, type: string }
+
+      - name: about
+        label: About us
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: paragraph1, label: Paragraph 1, type: text }
+          - { name: paragraph2, label: Paragraph 2, type: text }
+          - { name: image, label: Photo, type: image }
+          - { name: highlights, label: Highlights, type: string, list: true }
+
+      - name: stats
+        label: Numbers strip
+        type: object
+        list: true
+        fields:
+          - { name: number, label: Number, type: string }
+          - { name: label, label: Label, type: string }
+
+      - name: course
+        label: Course & fees
+        type: object
+        fields:
+          - { name: heading, label: Section heading, type: string }
+          - { name: name, label: Course name, type: string }
+          - { name: fee, label: "Fee in ₹ (numbers only)", type: string }
+          - name: details
+            label: Course details
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Label, type: string }
+              - { name: value, label: Value, type: string }
+          - name: week
+            label: Weekly schedule
+            type: object
+            list: true
+            fields:
+              - { name: day, label: Day(s), type: string }
+              - { name: text, label: What happens, type: text }
+          - { name: timing_text, label: Timing note, type: string }
+
+      - name: learn
+        label: What you'll learn
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - name: items
+            label: Topics
+            type: object
+            list: true
+            fields:
+              - { name: icon, label: Emoji icon, type: string }
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Description, type: text }
+
+      - name: cars
+        label: Our cars
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: note, label: Note under cars, type: string }
+          - name: items
+            label: Cars
+            type: object
+            list: true
+            fields:
+              - { name: name, label: Car name, type: string }
+              - { name: text, label: Short description, type: string }
+              - { name: image, label: Photo, type: image }
+
+      - name: gallery
+        label: Photo gallery
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - name: photos
+            label: Photos
+            type: object
+            list: true
+            fields:
+              - { name: image, label: Photo, type: image }
+              - { name: caption, label: Caption, type: string }
+
+      - name: branches
+        label: Branches
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Branch name, type: string }
+          - { name: address, label: Address, type: text }
+          - { name: instructor, label: Instructor, type: string }
+          - { name: phone, label: Phone number, type: string }
+          - { name: rating, label: Rating text, type: string }
+          - { name: map_search, label: Map search text, type: string }
+          - { name: directions_link, label: Google Maps link, type: string }
+
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - { name: question, label: Question, type: string }
+          - { name: answer, label: Answer, type: text }
+
+      - name: contact
+        label: Contact section
+        type: object
+        fields:
+          - { name: heading, label: Heading, type: string }
+          - { name: text, label: Text, type: text }
