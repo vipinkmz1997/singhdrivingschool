@@ -13,7 +13,7 @@ details:
 - label: Saturday
   value: Theory class
 - label: Sunday
-  value: false
+  value: Holiday
 - label: Timing
   value: 6:00 AM – 7:00 PM (choose your slot)
 week:

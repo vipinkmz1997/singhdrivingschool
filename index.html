@@ -150,7 +150,7 @@ layout: null
           <div class="fee">₹{{ co.fee }}<small>/-</small></div>
           <ul class="course-list">
             {%- for d in co.details %}
-            <li><b>{{ d.label }}:</b> {{ d.value }}</li>
+            <li><b>{{ d.label }}:</b> {% if d.value == false %}Off{% elsif d.value == true %}Yes{% else %}{{ d.value }}{% endif %}</li>
             {%- endfor %}
           </ul>
           <a href="#contact" class="btn btn-block">Book Your Seat</a>
