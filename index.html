@@ -91,11 +91,13 @@ layout: null
         </div>
       </div>
       <div class="hero-card">
+        {%- if hb.show_price_tag %}
         <div class="price-tag">
           <small>{{ hb.price_label }}</small>
           <strong>{{ hb.price }}</strong>
           <span>{{ hb.price_note }}</span>
         </div>
+        {%- endif %}
         <img src="{{ hb.image | relative_url }}" alt="{{ c.school_name }} training car" class="hero-car">
       </div>
     </div>

@@ -15,6 +15,7 @@ content:
       - { name: heading_line2, label: Big heading – line 2 (red), type: string }
       - { name: text, label: Short intro under the heading, type: text }
       - { name: image, label: Main photo (right side), type: image, description: "Tip: a landscape photo of your car works best." }
+      - { name: show_price_tag, label: Show the red price tag on the photo, type: boolean, description: "Switch on to show the 3 fields below on the banner photo." }
       - { name: price_label, label: Red price tag – top line, type: string, description: "Small text, e.g. Full course fee" }
       - { name: price, label: Red price tag – price, type: string, description: "e.g. ₹4500" }
       - { name: price_note, label: Red price tag – bottom line, type: string, description: "e.g. 3 weeks · 120 km" }
