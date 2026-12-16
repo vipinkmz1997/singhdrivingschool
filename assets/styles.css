@@ -214,3 +214,6 @@ details p { margin-top: 10px; color: var(--muted); }
 .slider-dots button.active { background: var(--red); width: 26px; border-radius: 6px; }
 @media (max-width: 900px) { .gallery figure { flex-basis: calc((100% - 18px) / 2); } .gallery img { height: 240px; } .slider-btn.prev { left: -8px; } .slider-btn.next { right: -8px; } }
 @media (max-width: 560px) { .gallery figure { flex-basis: 85%; } .gallery img { height: 260px; } .slider-btn { width: 40px; height: 40px; font-size: 1.6rem; } }
+/* Show the whole hero photo (portrait or landscape) without cropping */
+.hero-card { display: flex; justify-content: center; }
+.hero-car { width: auto; max-width: 100%; height: auto; max-height: 520px; object-fit: contain; }
