@@ -33,7 +33,6 @@ layout: null
     "@type": "DrivingSchool",
     "name": {{ c.school_name | jsonify }},
     "telephone": {{ c.main_phone | jsonify }},
-    "priceRange": {{ co.fee | prepend: "₹" | jsonify }},
     "department": [
       {%- for b in br.list -%}
       {"@type": "DrivingSchool", "name": {{ b.name | prepend: " – " | prepend: c.school_name | jsonify }}, "telephone": {{ b.phone | jsonify }}, "address": {{ b.address | jsonify }}}{% unless forloop.last %},{% endunless %}
