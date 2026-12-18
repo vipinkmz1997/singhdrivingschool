@@ -49,3 +49,6 @@ document.querySelectorAll('[data-slider]').forEach(slider => {
   window.addEventListener('resize', render);
   render();
 });
+
+// Social icons without a link yet (e.g. YouTube): don't jump to the top of the page
+document.querySelectorAll('.social[href="#"]').forEach(a => a.addEventListener('click', e => e.preventDefault()));

@@ -226,3 +226,10 @@ details p { margin-top: 10px; color: var(--muted); }
 .icon-btn.dir { background: #1a73e8; color: #fff; }
 .icon-btn.call { background: var(--yellow); color: var(--black); }
 .icon-btn.wa { background: #25d366; color: #fff; }
+.socials { display: flex; gap: 10px; margin-top: 6px; }
+.social { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; color: #fff; transition: .2s; }
+.social:hover { transform: translateY(-2px); }
+.social.yt { background: #ff0000; }
+.social.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+.footer .socials { margin-top: 0; }
+.footer .social { width: 36px; height: 36px; }

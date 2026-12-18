@@ -162,6 +162,7 @@ content:
       - { name: main_whatsapp, label: Main WhatsApp number, type: string, description: "91 + 10 digits, no spaces, e.g. 919872186831" }
       - { name: timings, label: Opening hours, type: string }
       - { name: instagram, label: Instagram username, type: string }
+      - { name: youtube, label: YouTube channel link, type: string, description: "Full link, e.g. https://www.youtube.com/@singhdrivingschool. Leave empty until the channel is ready (the icon still shows)." }
       - { name: form_heading, label: Booking section heading, type: string }
       - { name: form_text, label: Booking section text, type: text }
       - { name: school_name, label: School name, type: string }
