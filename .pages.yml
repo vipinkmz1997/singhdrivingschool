@@ -49,7 +49,9 @@ content:
     fields:
       - { name: heading, label: Section heading, type: string }
       - { name: name, label: Course name, type: string }
-      - { name: fee, label: Fee in the course box, type: string, description: "Numbers only, e.g. 4500 (₹ is added automatically). Also update the red price tag in 1. Top banner." }
+      - { name: original_fee, label: Old price (shown crossed out), type: string, description: "Numbers only, e.g. 5000. Leave empty to show no discount." }
+      - { name: fee, label: Fee (current price), type: string, description: "Numbers only, e.g. 4500. ₹ is added automatically." }
+      - { name: offer_text, label: Small offer note under the price, type: string, description: "e.g. Limited period offer. Leave empty to hide." }
       - name: details
         label: Course details (list in the white box)
         type: object

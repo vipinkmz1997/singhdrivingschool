@@ -1,6 +1,8 @@
 heading: One complete course. One simple price.
 name: Car Driving Course
+original_fee: '5000'
 fee: '4500'
+offer_text: ''
 details:
 - label: Duration
   value: 3 weeks

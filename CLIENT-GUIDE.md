@@ -20,7 +20,7 @@ You can change any text, price, phone number or photo on the website yourself. Y
    9. **Contact & notice bar**: phone numbers, WhatsApp, opening hours and the notice bar
    10. **Google search**: the text shown in Google results (you'll rarely need this)
 3. Open a section and change what you need. Lists start folded up, so click an item to open it.
-   - **Change the fee:** update it in **3. Course & fees → Fee** (and in **1. Top banner & price → Red price tag – price** if the price tag is switched on).
+   - **Change the fee:** go to **3. Course & fees → Fee (current price)**. To show a discount, type the old price in **Old price (shown crossed out)**. Leave it empty for no discount.
    - **Add a gallery photo:** go to **6. Photo gallery → Add an entry**, upload the photo and optionally add a caption. Visitors scroll through the photos with arrows, so you can add as many as you like.
    - **Show a notice** (e.g. "Closed on 26 January"): type it in **9. Contact & notice bar → Notice bar**. Empty the box to hide it again.
 4. Click **Save**. Wait 1–2 minutes, then refresh the website.

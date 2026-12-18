@@ -214,3 +214,15 @@ details p { margin-top: 10px; color: var(--muted); }
 .slider-dots button.active { background: var(--red); width: 26px; border-radius: 6px; }
 @media (max-width: 900px) { .gallery figure { flex-basis: calc((100% - 18px) / 2); } .gallery img { height: 240px; } .slider-btn.prev { left: -8px; } .slider-btn.next { right: -8px; } }
 @media (max-width: 560px) { .gallery figure { flex-basis: 85%; } .gallery img { height: 260px; } .slider-btn { width: 40px; height: 40px; font-size: 1.6rem; } }
+
+/* Round 3 */
+.badge { font-size: .95rem; padding: 8px 18px; letter-spacing: .3px; }
+.old-fee { color: #9a9a9a; font-size: 1.8rem; font-weight: 600; text-decoration-thickness: 3px; margin-right: 6px; }
+.offer { display: inline-block; background: var(--yellow); color: var(--black); font-weight: 700; font-size: .8rem; padding: 4px 12px; border-radius: 50px; margin: -8px 0 16px; }
+.section.alt .instructor { background: #fff; }
+.branch-actions { gap: 12px; }
+.icon-btn { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; transition: .2s; box-shadow: 0 4px 12px rgba(0,0,0,.12); }
+.icon-btn:hover { transform: translateY(-2px); }
+.icon-btn.dir { background: #1a73e8; color: #fff; }
+.icon-btn.call { background: var(--yellow); color: var(--black); }
+.icon-btn.wa { background: #25d366; color: #fff; }
