@@ -64,8 +64,8 @@ layout: null
       </a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
       <nav class="nav">
-        <a href="#fleet">Our Cars</a>
         <a href="#course">Course</a>
+        <a href="#fleet">Our Cars</a>
         <a href="#about">About</a>
         <a href="#gallery">Gallery</a>
         <a href="#branches">Branches</a>
@@ -103,22 +103,7 @@ layout: null
     </div>
   </section>
 
-  <section id="fleet" class="section">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Our cars</span>
-        <h2>{{ ca.heading }}</h2>
-      </div>
-      <div class="fleet">
-        {%- for c in ca.items %}
-        <figure class="car"><img src="{{ c.image | relative_url }}" alt="{{ c.name }} training car" loading="lazy"><figcaption><strong>{{ c.name }}</strong><span>{{ c.text }}</span></figcaption></figure>
-        {%- endfor %}
-      </div>
-      <p class="note">{{ ca.note }}</p>
-    </div>
-  </section>
-
-  <section id="course" class="section alt">
+  <section id="course" class="section">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Course details</span>
@@ -143,6 +128,21 @@ layout: null
           <div class="week-timing"><span>🕕</span><div><strong>{{ c.timings }}</strong><p>{{ co.timing_text }}</p></div></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="fleet" class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our cars</span>
+        <h2>{{ ca.heading }}</h2>
+      </div>
+      <div class="fleet">
+        {%- for c in ca.items %}
+        <figure class="car"><img src="{{ c.image | relative_url }}" alt="{{ c.name }} training car" loading="lazy"><figcaption><strong>{{ c.name }}</strong><span>{{ c.text }}</span></figcaption></figure>
+        {%- endfor %}
+      </div>
+      <p class="note">{{ ca.note }}</p>
     </div>
   </section>
 
