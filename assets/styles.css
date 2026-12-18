@@ -233,3 +233,5 @@ details p { margin-top: 10px; color: var(--muted); }
 .social.ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
 .footer .socials { margin-top: 0; }
 .footer .social { width: 36px; height: 36px; }
+.nav-toggle { background: var(--yellow); color: var(--black); width: 44px; height: 44px; border-radius: 10px; font-size: 1.5rem; line-height: 1; box-shadow: 0 4px 10px rgba(0,0,0,.12); }
+.nav-toggle:hover, .nav-toggle[aria-expanded="true"] { background: var(--yellow-dark); }
