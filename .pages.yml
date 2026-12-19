@@ -14,7 +14,7 @@ content:
       - { name: heading_line1, label: Big heading – line 1 (black), type: string }
       - { name: heading_line2, label: Big heading – line 2 (red), type: string }
       - { name: text, label: Short intro under the heading, type: text }
-      - { name: image, label: Main photo (right side), type: image, descriptiQon: "Tip: a landscape photo of your car works best." }
+      - { name: image, label: Main photo (right side), type: image, description: "Tip: a landscape photo of your car works best." }
       - { name: show_price_tag, label: Show the red price tag on the photo, type: boolean, description: "Switch on to show the 3 fields below on the banner photo." }
       - { name: price_label, label: Red price tag – top line, type: string, description: "Small text, e.g. Full course fee" }
       - { name: price, label: Red price tag – price, type: string, description: "e.g. ₹4500" }
@@ -131,7 +131,7 @@ content:
           - { name: name, label: Branch name, type: string }
           - { name: address, label: Address, type: text }
           - { name: instructor, label: Instructor, type: string }
-          - { name: phone, label: Phone number, type: string, description: "10 digits, e.g. 98721 86831. Also used for Call and WhatsApp buttons." }
+          - { name: phone, label: Phone number, type: string, description: "10 digits, e.g. 98721 86831. Used for this branch's Call button." }
           - { name: rating, label: Rating text, type: string }
           - { name: directions_link, label: Google Maps link (Get Directions button), type: string }
           - { name: map_search, label: "Map: what to search on Google Maps", type: string, description: "Usually the school name + address. Only change if the map shows the wrong place." }
@@ -159,7 +159,7 @@ content:
     fields:
       - { name: announcement, label: Notice bar at the very top, type: string, description: "e.g. Closed on 26 January. Leave empty to hide it." }
       - { name: main_phone, label: Main phone number (Call buttons), type: string }
-      - { name: main_whatsapp, label: Main WhatsApp number, type: string, description: "91 + 10 digits, no spaces, e.g. 919872186831" }
+      - { name: main_whatsapp, label: WhatsApp number (all WhatsApp buttons and the booking form), type: string, description: "91 + 10 digits, no spaces, e.g. 919872186831" }
       - { name: timings, label: Opening hours, type: string }
       - { name: instagram, label: Instagram username, type: string }
       - { name: youtube, label: YouTube channel link, type: string, description: "Full link, e.g. https://www.youtube.com/@singhdrivingschool. Leave empty until the channel is ready (the icon still shows)." }

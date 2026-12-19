@@ -7,14 +7,14 @@ toggle.addEventListener('click', () => {
 });
 nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
 
-// Enquiry form -> WhatsApp message to the chosen branch
+// Enquiry form -> WhatsApp message to the school's main WhatsApp number
 const form = document.getElementById('enquiry');
 form.addEventListener('submit', e => {
   e.preventDefault();
   const f = new FormData(form);
-  const branchName = form.branch.options[form.branch.selectedIndex].text;
+  const branchName = f.get('branch');
   const msg = `Hi ${form.dataset.school}, I want to join the driving course.\n\nName: ${f.get('name')}\nPhone: ${f.get('phone')}\nBranch: ${branchName}\nPreferred time: ${f.get('time')}`;
-  window.open(`https://wa.me/${f.get('branch')}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+  window.open(`https://wa.me/${form.dataset.whatsapp}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
 });
 
 // Gallery slider: arrows + dots, works with swipe too
